@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Practice | Dinesh</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-stone-100 text-slate-800">
+  <main class="mx-auto max-w-6xl px-5 py-14">
+    <p class="text-sm font-bold uppercase tracking-widest text-teal-700">Tailwind CSS practice</p>
+    <h1 class="mt-3 text-4xl font-extrabold tracking-tight">My practice project cards</h1>
+    <p class="mt-3 max-w-2xl text-slate-600">This is a separate page to practise Tailwind utility classes without mixing
+      them into the Bootstrap portfolio.</p>
+
+    <div class="mt-9 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <article
+        class="rounded-xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+        <p class="text-xs font-bold tracking-widest text-teal-700">PROJECT 01</p>
+        <h2 class="mt-4 text-xl font-bold">InfraGuard AI</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-600">A project monitoring concept that identifies possible cost and
+          schedule risks.</p>
+        <div class="mt-5 flex flex-wrap gap-2"><span
+            class="rounded-full bg-teal-50 px-3 py-1 text-xs text-teal-800">React</span><span
+            class="rounded-full bg-teal-50 px-3 py-1 text-xs text-teal-800">FastAPI</span></div>
+      </article>
+
+      <article
+        class="rounded-xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+        <p class="text-xs font-bold tracking-widest text-teal-700">PROJECT 02</p>
+        <h2 class="mt-4 text-xl font-bold">Social Media App</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-600">A practice application for user interaction and frontend
+          development.</p>
+        <div class="mt-5 flex flex-wrap gap-2"><span
+            class="rounded-full bg-teal-50 px-3 py-1 text-xs text-teal-800">React.js</span><span
+            class="rounded-full bg-teal-50 px-3 py-1 text-xs text-teal-800">SQL</span></div>
+      </article>
+
+      <article
+        class="rounded-xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+        <p class="text-xs font-bold tracking-widest text-teal-700">PROJECT 03</p>
+        <h2 class="mt-4 text-xl font-bold">E-Commerce Website</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-600">An online shopping project for practising product and page
+          layouts.</p>
+        <div class="mt-5 flex flex-wrap gap-2"><span
+            class="rounded-full bg-teal-50 px-3 py-1 text-xs text-teal-800">HTML</span><span
+            class="rounded-full bg-teal-50 px-3 py-1 text-xs text-teal-800">CSS</span></div>
+      </article>
+    </div>
+    <a href="index.html" class="mt-8 inline-block font-semibold text-teal-800 underline underline-offset-4">Back to main
+      portfolio</a>
+  </main>
+</body>
+
+</html>
